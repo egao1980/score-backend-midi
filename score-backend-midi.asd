@@ -1,7 +1,7 @@
 (defsystem "score-backend-midi"
   :version "0.2.0"
   :description "Standard MIDI File export and import for score-protocol: tracks and channels per voice, tempo map, lyrics, chord text, unfolded repeats, rehearsal mixes; quantisation through sat-protocol, spelling through music-theory; timed note events (onsets in seconds, pitches with cents) to a score"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "score-protocol" "0.3.0")
                (:version "midi-protocol" "0.1.0")

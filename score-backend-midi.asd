@@ -25,8 +25,8 @@
   :in-order-to ((test-op (test-op "score-backend-midi/tests"))))
 
 (defsystem "score-backend-midi/tests"
-  :depends-on ("score-backend-midi" (:version "rove" "0.11.1") "cl-stack-pathlib"
-               "process-backend-uiop")
+  :depends-on ("score-backend-midi" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2")
+               "cl-stack-pathlib" "process-backend-uiop")
   :pathname "tests"
   :serial t
   :components ((:file "package")
